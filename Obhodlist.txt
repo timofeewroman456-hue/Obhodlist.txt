@@ -1,0 +1,8 @@
+#profile-title: Обход WiFi
+#profile-update-interval: 2
+#support-url: https://t.me/@Obhodlista1234
+#profile-web-page-url: https://t.me/bypassInterne
+#subscription-userinfo: upload=0; download=0; total=0; expire=3803752800
+vless://e5cdf347-d91e-4773-8645-e1c4991ee871@212.193.152.120:443?path=%2Fstream%2Flive&security=tls&encryption=none&host=s35222.cdn.ngenix.net&fp=qq&allowinsecure=0&type=ws&sni=s35222.cdn.ngenix.net#5.+%F0%9F%87%B3%F0%9F%87%B1+The+Netherlands
+vless://ec76ba12-2e86-11f1-8e37-df39dc6cc8d2@51.195.91.135:10004?path=%2Fvpnjantit&security=none&encryption=none&type=ws#2.+%F0%9F%87%A9%F0%9F%87%AA+Germany
+vless://f17d4129-ee8b-48f4-baa6-89de1e906b8e@185.152.92.18:4310?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&allowinsecure=0&type=tcp&flow=xtls-rprx-vision&sni=files.moscownews24.ru#3.+%F0%9F%87%B7%F0%9F%87%BA+Russia
